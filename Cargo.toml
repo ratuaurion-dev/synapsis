@@ -15,7 +15,7 @@ edition = "2021"
 authors = ["Ratu <user@workspace.local>"]
 
 [workspace.dependencies]
-redb = "4.4.0"
+redb = "5.0.0"
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 syno-vmm = { path = "crates/syno-vmm" }
